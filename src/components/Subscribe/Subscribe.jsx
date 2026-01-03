@@ -14,7 +14,7 @@ const Subscribe = () => {
     <div data-aos="zoom-in"
     className='mb-20 bg-gray-100 text-white '
     style={BannerImg}>
-        <div className='max-w-[1170px] m-auto backdrop-blur-sm py-10'>
+        <div className='max-w-293 m-auto backdrop-blur-sm py-10'>
             <div className='space-y-6 max-w-xl mx-auto py-10'>
                 <h1 
                 className='text-2xl text-center  sm:text-4xl font-semibold'>Get Notified About New Products </h1>

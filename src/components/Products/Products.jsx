@@ -50,9 +50,9 @@ const ProductsData = [
 const Products = () => {
   return (
     <div className='mt-14 mb-12'>
-        <div className='max-w-[1170px] m-auto'>
+        <div className='max-w-293 m-auto'>
             {/* Header section */}
-            <div data-aos="fade-up" className='text-center mb-10 max-w-[600px] mx-auto'>
+            <div data-aos="fade-up" className='text-center mb-10 max-w-150 mx-auto'>
                 <p className='text-sm text-amber-400 '>Top Selling Products for you</p>
                 <h1 className='text-3xl font-bold'>Products</h1>
                 <p className='text-xs text-gray-400'>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Adipisci ea delectus amet accusamus dolores aperiam.
@@ -68,7 +68,7 @@ const Products = () => {
                         data-aos-delay={data.aosDelay}
                         key={data.id} className='space-y-3'>
                             <img src={data.img} alt=""
-                             className='h-[220px] w-[150px] object-cover rounded-md' />
+                             className='h-55 w-38 object-cover rounded-md' />
                              <div>
                                 <h3 className='font-semibold '>{data.title}
                                 </h3>

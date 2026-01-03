@@ -6,14 +6,14 @@ import { GiFoodTruck } from 'react-icons/gi';
 
 const Banner = () => {
   return (
-    <div className='min-h-[550px] flex justify-center items-center py-12 sm:py-0'>
-        <div className='max-w-[1170px] m-auto '>
+    <div className='min-h-138 flex justify-center items-center py-12 sm:py-0'>
+        <div className='max-w-293 m-auto '>
             <div className='grid grid-cols-1 sm:grid-cols-2 gap-6 items-center'>
                 {/* image section */}
                 <div 
                 data-aos="zoom-in">
                     <img src={BannerImg} alt="" 
-                    className='max-w-[400px] h-[350px] w-full mx-auto drop-shadow-[-10px_10px_12px_rgba(0,0,0,1)] object-cover '/>
+                    className='max-w-100 h-88 w-full mx-auto drop-shadow-[-10px_10px_12px_rgba(0,0,0,1)] object-cover '/>
                 </div>
                 {/* text details dection */}
                 <div className='flex flex-col justify-center gap-6 sm:pt-0 '>

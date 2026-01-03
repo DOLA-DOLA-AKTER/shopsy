@@ -30,7 +30,7 @@ const TopProducts = ( {handleOrderPopup} ) => {
     <div>
         <div
         data-aos="fade-up"
-        className='max-w-[1170px] m-auto'>
+        className='max-w-293 m-auto'>
             {/* Header Section */}
             <div className='text-left mb-30'>
                 <p className='text-sm text-amber-400 '>Top Rated Products for you</p>
@@ -44,11 +44,11 @@ const TopProducts = ( {handleOrderPopup} ) => {
                 {ProductsData.map((data) => (
                     <div 
                     data-aos="zoom-in"
-                    className='rounded-2xl bg-white hover:bg-black/80 hover:text-white relative shadow-xl duration-high group max-w-[300px]'>
+                    className='rounded-2xl bg-white hover:bg-black/80 hover:text-white relative shadow-xl duration-high group max-w-75'>
                         {/* image section */}
-                        <div className='h-[100px]'>
+                        <div className='h-25'>
                             <img src={data.img} alt="" 
-                            className='max-w-[140px] block mx-auto transform -translate-y-20 group-hover:scale-105 duration-300 drop-shadow-md'/>
+                            className='max-w-35 block mx-auto transform -translate-y-20 group-hover:scale-105 duration-300 drop-shadow-md'/>
                         </div>
                         {/* details section */}
                         <div className='p-4 text-center'>
